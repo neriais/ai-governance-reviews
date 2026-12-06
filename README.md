@@ -2,7 +2,7 @@
 
 Working governance reviews of everyday AI systems, with the full test records and raw outputs published alongside the conclusions.
 
-**Neria Sebastien, Ed.D.** Director of Faculty Programs and Services, Center for Teaching and Learning, Columbia University Irving Medical Center. The reviews in this repository are independent professional work and do not represent the positions of any employer.
+**Neria Sebastien - The reviews in this repository are independent professional work and do not represent the positions of any employer.
 
 ## Why this repository exists
 
