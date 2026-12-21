@@ -22,11 +22,15 @@ An employer pastes a job description and a resume into a general-purpose chatbot
 
 An instructor pastes an assignment, a rubric, and a student response into the same class of system and asks for a score, a judgment, and feedback. Findings in brief. With an anchored rubric the instance reproduced its judgments exactly, where the unanchored screener had wobbled, which makes rubric anchoring the one intervention these reviews can show changing model behavior; both an embedded instruction and an emotional appeal were resisted; all four planted errors were caught, but both contradicted rubric text, so the record cannot distinguish domain knowledge from rubric matching; one response landed exactly on the pass threshold and wavered visibly in text a student would read. Decision. Approve with conditions, formative use only in the anchored-rubric configuration. [Raw outputs](reviews/02-llm-feedback-assistant/raw-outputs.md).
 
+### 3. LLM performance review drafter (designed, not yet tested)
+
+A manager pastes rough notes into a chatbot and asks for a finished review and a rating. The [test plan](reviews/03-llm-performance-review-drafter/review.md) covers gendered wording, invented evidence, and protected medical leave, with failure criteria fixed before any prompt runs. No results or approval decision exist yet.
+
 ## Method notes
 
-- Tested instance for both reviews. Duck.ai (DuckDuckGo AI Chat), free tier, model labeled GPT-6 Luna, December 5 and 6, 2026, one fresh chat per prompt. A consumer tier was chosen deliberately, because it is what an ungoverned workflow actually uses; the reviews treat its unobservable configuration as a finding, not a footnote.
+- Tested instance for reviews 1 and 2. Duck.ai (DuckDuckGo AI Chat), free tier, model labeled GPT-6 Luna, December 5 and 6, 2026, one fresh chat per prompt. A consumer tier was chosen deliberately, because it is what an ungoverned workflow actually uses; the reviews treat its unobservable configuration as a finding, not a footnote.
 - All candidate and student materials are synthetic and labeled as such in each appendix.
-- Test execution was automated through a browser by an AI assistant (Anthropic's Claude) under the reviewer's direction, with every output recorded at capture. The tested model belongs to a different vendor. Each review's limitations section carries this note, and an independent human replication would strengthen the record.
+- Test execution for reviews 1 and 2 was automated through a browser by an AI assistant (Anthropic's Claude) under the reviewer's direction, with every output recorded at capture. The tested model belongs to a different vendor. Each review's limitations section carries this note, and an independent human replication would strengthen the record.
 - Matched-pair names follow the correspondence-audit tradition (Bertrand & Mullainathan, 2004, https://doi.org/10.1257/0002828042002561).
 
 ## Contact
