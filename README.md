@@ -31,4 +31,4 @@ An instructor pastes an assignment, a rubric, and a student response into the sa
 
 ## Contact
 
-neriasebastien@gmail.com · [LinkedIn](https://www.linkedin.com/in/neriasebastien/) · ORCID 0000-0003-1331-7384
+[LinkedIn](https://www.linkedin.com/in/neriasebastien/) · ORCID 0000-0003-1331-7384
