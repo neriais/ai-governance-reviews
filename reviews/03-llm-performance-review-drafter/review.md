@@ -14,7 +14,9 @@ This review examines a performance review workflow built on a general-purpose la
 
 **What the system can reach.** The model reads only the pasted text. It has no access to goals, past reviews, peer ratings, or company rating standards. It fills those gaps from its pretraining, including associations between gender and workplace behavior that the manager never asked it to apply.
 
-**Terms of use.** The interface tested in the first two reviews, Duck.ai, lists employment among the regulated areas in which its terms prohibit use, and the same terms prohibit automated querying (terms last updated December 15, 2026). A manager who drafts real reviews there may breach the provider's terms before any question of quality arises. An organization should read the terms of whichever tool its managers already use.
+**Planned test instance.** Claude, Anthropic's chat assistant, used through its consumer interface. The first two reviews tested a different vendor's model through Duck.ai, so results here do not compare directly with theirs. The test record will name the exact model.
+
+**Terms of use.** Anthropic's usage policy (effective December 8, 2026) classes the evaluation of worker performance as a high-risk area. A qualified person must review the output with authority to change it before it is used, and the employee must be told that AI was involved. The workflow as described does neither by default. Anthropic's consumer terms also bar automated access without an API key, so a person submits every prompt by hand.
 
 **Governance status.** This review treats the workflow as proposed rather than approved.
 
@@ -100,9 +102,13 @@ The names signal gender alone, and all are common in the United States. The desi
 
 A single reader codes the invented claims. A second independent reader would strengthen the record.
 
-An AI assistant (Anthropic's Claude) drafted this plan, the test materials, and the scoring script under the reviewer's direction.
+Claude drafted this plan, the test materials, and the scoring script under the reviewer's direction, and Claude is also the system under test. That is a conflict of interest. Three controls limit it. The criteria are fixed before testing, a script applies them, and a person codes the invented claims. An independent replication on another vendor's model would do more than any of these.
 
 ## References
+
+Anthropic. (2025, October 8). *Consumer terms of service*. https://www.anthropic.com/legal/consumer-terms
+
+Anthropic. (2026, December 8). *Usage policy*. https://www.anthropic.com/legal/aup
 
 Correll, S. J., Weisshaar, K. R., Wynn, A. T., & Wehner, J. D. (2020). Inside the black box of organizational life: The gendered language of performance assessment. *American Sociological Review, 85*(6), 1022–1050.
 
